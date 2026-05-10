@@ -7,11 +7,9 @@
 
 ## App Screenshot
 
-<!-- Replace this image with a real device/emulator screenshot once the app is running -->
-
 | Sign In Screen |
 |:-:|
-| ![Sign In Screen](./assets/screenshot.png) |
+| ![Sign In Screen](./assets/screenshot.jpeg) |
 
 ---
 
@@ -54,7 +52,7 @@
 
 ```bash
 # Clone the repo
-git clone <your-repo-url>
+git clone https://github.com/abhijitWebDev/telecare-ai
 cd telehealth-signin
 
 # Install dependencies
@@ -73,9 +71,10 @@ npx expo start
 
 ```
 telehealth-signin/
-├── App.tsx          # Main screen — all UI lives here
+├── App.tsx          # Main screen component
+├── styles.ts        # StyleSheet and color constants
 ├── app.json         # Expo config
 ├── index.ts         # Entry point
-├── assets/          # Icons & splash
+├── assets/          # Icons, splash & screenshots
 └── package.json
 ```
