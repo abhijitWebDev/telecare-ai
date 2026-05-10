@@ -10,6 +10,7 @@ import {
 } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { FontAwesome, Ionicons } from '@expo/vector-icons';
+import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { styles, GREEN, DARK, GRAY, WHITE } from './styles';
 
 /** Draws the 4-arm medical cross used as the app logo */
@@ -49,7 +50,8 @@ export default function App() {
   const [passwordFocused, setPasswordFocused] = useState(false);
 
   return (
-    <View style={styles.root}>
+    <SafeAreaProvider>
+      <SafeAreaView style={styles.root}>
       <StatusBar style="dark" />
       <KeyboardAvoidingView
         style={styles.flex}
@@ -163,6 +165,7 @@ export default function App() {
           </TouchableOpacity>
         </ScrollView>
       </KeyboardAvoidingView>
-    </View>
+      </SafeAreaView>
+    </SafeAreaProvider>
   );
 }
